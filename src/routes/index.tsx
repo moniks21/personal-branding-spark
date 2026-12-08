@@ -4,18 +4,23 @@ import PortfolioApp from "@/components_portfolio/PortfolioApp";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Dr Monika Singh Soni — Oral & Maxillofacial Surgeon" },
+      { title: "Dr Monika Singh Soni | Oral & Maxillofacial Surgeon, Research & Awards" },
       {
         name: "description",
         content:
-          "Dr Monika Singh Soni — AOMSI Fellow in Orthognathic Surgery & ABMSS Fellow in Cleft Lip and Palate Surgery. Oral & Maxillofacial Surgeon practicing in Surat, India.",
+          "Dr Monika Singh Soni — Oral & Maxillofacial Surgeon, consultant in Surat and Ahmedabad, with clinical research and award-winning scientific work.",
       },
-      { property: "og:title", content: "Dr Monika Singh Soni — Oral & Maxillofacial Surgeon" },
+      {
+        property: "og:title",
+        content: "Dr Monika Singh Soni | Oral & Maxillofacial Surgeon, Research & Awards",
+      },
       {
         property: "og:description",
         content:
-          "Advanced orthognathic, TMJ, and cleft surgical care — delivered with precision and compassion.",
+          "Dr Monika Singh Soni’s clinical practice, research publications, and professional honours.",
       },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
     ],
   }),
   component: Index,

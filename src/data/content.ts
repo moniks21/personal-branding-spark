@@ -1,5 +1,6 @@
 import nufaceLogo from "../assets/nuface_logo.png.asset.json";
 import tbsLogo from "../assets/tbs_logo.jpeg.asset.json";
+import pogonionAirwayPaper from "../assets/pogonion-airway-clinical-paper.jpg.asset.json";
 
 export const DOCTOR = {
   name: "Dr Monika Singh Soni",
@@ -101,7 +102,7 @@ export const EXPERIENCE = [
     desc: "Consultant practice in orthognathic, TMJ, cleft, and facial reconstructive surgery.",
   },
   {
-    date: "Jul 2026 — Present",
+    date: "Jul 2026 — Nov 2026",
     title: "Consultant · Oral & Maxillofacial Surgeon",
     org: "Nuface Maxillofacial & Dental Hospital, Surat",
     desc: "Independent consultant practice in orthognathic, TMJ, cleft, and maxillofacial surgery.",
@@ -151,6 +152,15 @@ export const EXPERIENCE = [
 ];
 
 export const PUBLICATIONS = [
+  {
+    year: "2026",
+    month: "Nov",
+    title:
+      "Pogonion Advancement and Airway Changes After Counterclockwise Maxillomandibular Rotation: A Quantitative Correlation Study",
+    journal: "Journal of Maxillofacial and Oral Surgery · Springer Nature",
+    tag: "Clinical Paper",
+    image: pogonionAirwayPaper.url,
+  },
   {
     year: "2026",
     month: "Feb",

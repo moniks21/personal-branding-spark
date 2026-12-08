@@ -9,8 +9,29 @@ import a7 from "../assets/award-7-2.jpeg.asset.json";
 import a8 from "../assets/award-8-2.jpeg.asset.json";
 import a9 from "../assets/award-9.jpeg.asset.json";
 import a10 from "../assets/award-10.jpeg.asset.json";
+import ginwallaTrophy from "../assets/ginwalla-trophy-winner.jpeg.asset.json";
+import aomsiMumbaiHonour from "../assets/aomsi-mumbai-2026-honour.jpeg.asset.json";
+import aomsiAwardPresentation from "../assets/aomsi-award-presentation.jpg.asset.json";
+import clinicalPresentation from "../assets/clinical-presentation.jpg.asset.json";
 
 const AWARD_MOMENTS = [
+  {
+    src: ginwallaTrophy.url,
+    caption:
+      "Winner, Dr M.S.N. Ginwalla Trophy for Best Scientific Paper · AOMSI National Conference, Mumbai, November 2026",
+  },
+  {
+    src: aomsiMumbaiHonour.url,
+    caption: "Honoured at the 50th AOMSI National Conference · Mumbai, 2026",
+  },
+  {
+    src: aomsiAwardPresentation.url,
+    caption: "Receiving recognition for scientific work at AOMSI, 2026",
+  },
+  {
+    src: clinicalPresentation.url,
+    caption: "Presenting clinical work and case photographs",
+  },
   { src: a1.url, caption: "Gold Medal testimonial · MS Ramaiah University of Applied Sciences" },
   { src: a2.url, caption: "Fourth Convocation · MS Ramaiah University of Applied Sciences" },
   { src: a3.url, caption: "Convocation with the faculty · MS Ramaiah University" },
