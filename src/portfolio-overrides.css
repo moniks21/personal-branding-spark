@@ -322,7 +322,7 @@ footer .container {
 }
 .hero-photo img {
   object-position: 50% 18%;
-  transform: scale(1.12);
+  transform: scale(1.15);
   transform-origin: 50% 20%;
 }
 

@@ -1,4 +1,5 @@
 import { DOCTOR } from "../data/content";
+import introductionPortrait from "../assets/introduction-portrait.png.asset.json";
 import { IconArrow, IconCaduceus, IconPin } from "./Icons";
 
 export default function Hero() {
@@ -38,7 +39,7 @@ export default function Hero() {
 
         <div className="hero-visual hero-photo">
           <img
-            src="/images/monika-portrait.png"
+            src={introductionPortrait.url}
             alt="Dr. Monika Singh in surgical scrubs at the hospital"
             loading="eager"
           />
